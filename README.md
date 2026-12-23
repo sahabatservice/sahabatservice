@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://sahabatservice.github.io/">
-    <img src="https://raw.githubusercontent.com/sahabatservice/sahabatservice/main/assets/profile-banner.svg?v=2" alt="sahabatservice — Djong Ecosystem" width="840" />
+    <img src="./assets/banner.svg" alt="sahabatservice — Djong Ecosystem" width="840" />
   </a>
   <br /><br />
   <a href="https://sahabatservice.github.io/"><img src="https://img.shields.io/badge/Portal-sahabatservice.github.io-0284c7?style=flat-square" alt="Djong Ecosystem Portal" /></a>
