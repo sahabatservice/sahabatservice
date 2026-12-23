@@ -36,7 +36,9 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **@djong/ui** | [![npm](https://img.shields.io/npm/v/%40djong%2Fui?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/ui) | `npm install @djong/ui` |
 | **@djong/ai-sdk** | [![npm](https://img.shields.io/npm/v/%40djong%2Fai-sdk?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/ai-sdk) | `npm install @djong/ai-sdk` |
 | **@djong/cron** | [![npm](https://img.shields.io/npm/v/%40djong%2Fcron?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/cron) | `npm install @djong/cron` |
+| **@djong/mcp** | [![npm](https://img.shields.io/npm/v/%40djong%2Fmcp?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/mcp) | `npx -y @djong/mcp` |
 | **djong-security-action** | [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-v0.1.1-24292F?style=flat-square&logo=github)](https://github.com/marketplace/actions/djong-security-zero-dep-audit) | `uses: sahabatservice/djong-security-action@v0.1.1` |
+| **djong-saas-kit** | [![GitHub Template](https://img.shields.io/badge/GitHub-Template%20Repo-24292F?style=flat-square&logo=github)](https://github.com/sahabatservice/djong-saas-kit) | `git clone https://github.com/sahabatservice/djong-saas-kit.git` |
 
 ---
 
@@ -57,6 +59,8 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **@djong/ui** | Web Components (ESM) | `0` | [Docs](https://github.com/sahabatservice/djong-ui#readme) | — | [sahabatservice/djong-ui](https://github.com/sahabatservice/djong-ui) |
 | **@djong/ai-sdk** | TypeScript / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-ai-sdk#readme) | — | [sahabatservice/djong-ai-sdk](https://github.com/sahabatservice/djong-ai-sdk) |
 | **@djong/cron** | TypeScript / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-cron#readme) | — | [sahabatservice/djong-cron](https://github.com/sahabatservice/djong-cron) |
+| **@djong/mcp** | Node.js / MCP (stdio + HTTP) | `0` | [Docs](https://github.com/sahabatservice/djong-mcp#readme) | — | [sahabatservice/djong-mcp](https://github.com/sahabatservice/djong-mcp) |
+| **djong-saas-kit** | GitHub Template (Node.js / SQLite) | `0` | [Docs](https://github.com/sahabatservice/djong-saas-kit#readme) | — | [sahabatservice/djong-saas-kit](https://github.com/sahabatservice/djong-saas-kit) |
 
 ---
 
