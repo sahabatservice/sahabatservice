@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-label="sahabatservice — Djong Ecosystem">
+  <defs>
+    <linearGradient id="bgProf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="sailMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="sailSub" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="176" rx="22" fill="url(#bgProf)" stroke="#1E293B" stroke-width="2" />
+
+  <!-- Djong emblem -->
+  <rect x="28" y="34" width="112" height="112" rx="22" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+  <path d="M82 50 L118 98 L82 98 Z" fill="url(#sailMain)" />
+  <path d="M74 63 L74 98 L51 98 Z" fill="url(#sailSub)" opacity="0.95" />
+  <path d="M44 105 L124 105 L113 123 L55 123 Z" fill="#E2E8F0" />
+  <path d="M51 112 L117 112" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M41 132 Q62 125 84 132 T127 132" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" />
+
+  <!-- Title & subtitle -->
+  <text x="168" y="84" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">
+    sahabatservice <tspan fill="#38BDF8">/ Djong Ecosystem</tspan>
+  </text>
+  <text x="170" y="114" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="500" fill="#94A3B8">
+    Zero-dependency full-stack frameworks across 6 languages &amp; DjongLang (.djong)
+  </text>
+  <text x="170" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#38BDF8">
+    Node.js &middot; Python &middot; PHP &middot; .NET 9 &middot; Go &middot; Rust &middot; .djong &middot; 0 external dependencies
+  </text>
+</svg>

@@ -1,0 +1,56 @@
+<div align="center">
+  <a href="https://sahabatservice.github.io/">
+    <img src="./assets/profile-banner.svg" alt="sahabatservice — Djong Ecosystem" width="100%" />
+  </a>
+  <br /><br />
+  <a href="https://sahabatservice.github.io/"><img src="https://img.shields.io/badge/Portal-sahabatservice.github.io-0284c7?style=flat-square" alt="Djong Ecosystem Portal" /></a>
+  <img src="https://img.shields.io/badge/Dependencies-0%20External-16a34a?style=flat-square" alt="Zero External Dependencies" />
+  <img src="https://img.shields.io/badge/Languages-6%20Frameworks%20%2B%20.djong-334155?style=flat-square" alt="6 Frameworks + DjongLang" />
+  <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
+</div>
+
+---
+
+### About
+
+Creator of the **Djong Ecosystem** — a cross-language suite of zero-dependency, batteries-included full-stack web frameworks and an immutable-by-default programming language (`.djong`).
+
+Every project is built strictly on its host standard library (`0 npm`, `0 pip`, `0 Composer`, `0 NuGet`, `0 Go modules`, `0 Rust crates`) with a unified architecture: **Zero-API RPC**, **schema validation**, **native MCP servers**, **enterprise security controls**, **SSE & RFC 6455 WebSocket**, **Prometheus telemetry**, and **bilingual documentation (EN & ID)**.
+
+---
+
+### Djong Ecosystem
+
+| Project | Runtime | External Deps | Live Docs | Playground | Source |
+| --- | --- | :---: | --- | --- | --- |
+| **DjongJS** | Node.js `>= 22` | `0` | [EN](https://sahabatservice.github.io/DjongJS/) / [ID](https://sahabatservice.github.io/DjongJS/id/) | [Try](https://sahabatservice.github.io/DjongJS/playground.html) | [sahabatservice/DjongJS](https://github.com/sahabatservice/DjongJS) |
+| **DjongPY** | Python `>= 3.11` (ASGI 3.0) | `0` | [EN](https://sahabatservice.github.io/DjongPY/) / [ID](https://sahabatservice.github.io/DjongPY/id/) | [Try](https://sahabatservice.github.io/DjongPY/playground.html) | [sahabatservice/DjongPY](https://github.com/sahabatservice/DjongPY) |
+| **DjongPHP** | PHP `>= 8.1` (PSR-4) | `0` | [EN](https://sahabatservice.github.io/DjongPHP/) / [ID](https://sahabatservice.github.io/DjongPHP/id/) | [Try](https://sahabatservice.github.io/DjongPHP/playground.html) | [sahabatservice/DjongPHP](https://github.com/sahabatservice/DjongPHP) |
+| **DjongNET** | C# / .NET `9` (BCL) | `0` | [EN](https://sahabatservice.github.io/DjongNET/) / [ID](https://sahabatservice.github.io/DjongNET/id/) | [Try](https://sahabatservice.github.io/DjongNET/playground.html) | [sahabatservice/DjongNET](https://github.com/sahabatservice/DjongNET) |
+| **DjongGO** | Go `>= 1.23` (`stdlib`) | `0` | [EN](https://sahabatservice.github.io/DjongGO/) / [ID](https://sahabatservice.github.io/DjongGO/id/) | [Try](https://sahabatservice.github.io/DjongGO/playground.html) | [sahabatservice/DjongGO](https://github.com/sahabatservice/DjongGO) |
+| **DjongRS** | Rust `2021` (`std`) | `0` | [EN](https://sahabatservice.github.io/DjongRS/) / [ID](https://sahabatservice.github.io/DjongRS/id/) | [Try](https://sahabatservice.github.io/DjongRS/playground.html) | [sahabatservice/DjongRS](https://github.com/sahabatservice/DjongRS) |
+| **DjongLang** | `.djong` (`JS`/`Py`/`C11`) | `0` | [EN](https://sahabatservice.github.io/DjongLang/) / [ID](https://sahabatservice.github.io/DjongLang/id/) | [Try](https://sahabatservice.github.io/DjongLang/playground.html) | [sahabatservice/DjongLang](https://github.com/sahabatservice/DjongLang) |
+| **djong-security-action** | GitHub Action | `0` | [Docs](https://github.com/sahabatservice/djong-security-action#readme) | — | [sahabatservice/djong-security-action](https://github.com/sahabatservice/djong-security-action) |
+| **Djong Toolkit** | VS Code `>= 1.80` | `0` | [Docs](https://github.com/sahabatservice/djong-toolkit-vscode#readme) | — | [sahabatservice/djong-toolkit-vscode](https://github.com/sahabatservice/djong-toolkit-vscode) |
+
+---
+
+### Verified 6-Language Benchmark (`ubuntu-latest`)
+
+5,000 in-process dynamic JSON route dispatches (`GET /ping/:id`) with security headers enabled on identical GitHub Actions `ubuntu-latest` hardware ([verifiable CI run #50835656130](https://github.com/sahabatservice/sahabatservice.github.io/actions/runs/50835656130)):
+
+| Framework | Runtime | Time (5,000 req) | Throughput |
+| --- | --- | ---: | ---: |
+| **DjongRS** | Rust 2021 (`--release`) | `2.2 ms` | **2,228,849 req/s** |
+| **DjongGO** | Go 1.24 (`http.Handler`) | `17.3 ms` | **288,983 req/s** |
+| **DjongNET** | .NET 9 (`Release`) | `20.9 ms` | **239,673 req/s** |
+| **DjongPHP** | PHP 8.3 (`handle()`) | `39.8 ms` | **125,555 req/s** |
+| **DjongPY** | Python 3.12 (`async`) | `41.2 ms` | **121,298 req/s** |
+| **DjongJS** | Node.js 22 (Web-Standard `app.fetch`) | `149.7 ms` | **33,405 req/s** |
+
+---
+
+### Links
+
+- **Ecosystem Portal:** https://sahabatservice.github.io/ (English) &middot; https://sahabatservice.github.io/id/ (Bahasa Indonesia)
+- **LLM / AI Reference:** https://sahabatservice.github.io/llms.txt &middot; https://sahabatservice.github.io/llms-full.txt
