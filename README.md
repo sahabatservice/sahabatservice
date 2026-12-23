@@ -32,6 +32,11 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **DjongRS** | [![crates.io](https://img.shields.io/crates/v/djongrs?style=flat-square&color=DEA584)](https://crates.io/crates/djongrs) | `cargo add djongrs` |
 | **DjongLang** | [![PyPI](https://img.shields.io/pypi/v/djonglang?style=flat-square&color=3775A9)](https://pypi.org/project/djonglang/) | `pip install djonglang` |
 | **Djong Toolkit** | [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/sahabatservice.djong-toolkit?style=flat-square&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=sahabatservice.djong-toolkit) | `code --install-extension sahabatservice.djong-toolkit` |
+| **djong_flutter** | [![pub.dev](https://img.shields.io/pub/v/djong_flutter?style=flat-square&color=0175C2)](https://pub.dev/packages/djong_flutter) | `flutter pub add djong_flutter` |
+| **@djong/ui** | [![npm](https://img.shields.io/npm/v/%40djong%2Fui?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/ui) | `npm install @djong/ui` |
+| **@djong/ai-sdk** | [![npm](https://img.shields.io/npm/v/%40djong%2Fai-sdk?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/ai-sdk) | `npm install @djong/ai-sdk` |
+| **@djong/cron** | [![npm](https://img.shields.io/npm/v/%40djong%2Fcron?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/cron) | `npm install @djong/cron` |
+| **djong-security-action** | [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-v0.1.1-24292F?style=flat-square&logo=github)](https://github.com/marketplace/actions/djong-security-zero-dep-audit) | `uses: sahabatservice/djong-security-action@v0.1.1` |
 
 ---
 
