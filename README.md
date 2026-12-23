@@ -19,6 +19,19 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 
 ---
 
+### Install from Official Registries
+
+| Package | Registry | Install / Run Command |
+| --- | --- | --- |
+| **DjongJS** | [![npm](https://img.shields.io/npm/v/djongjs?style=flat-square&color=CB3837)](https://www.npmjs.com/package/djongjs) | `npm install djongjs` |
+| **create-djong** | [![npm](https://img.shields.io/npm/v/create-djong?style=flat-square&color=CB3837)](https://www.npmjs.com/package/create-djong) | `npx create-djong` |
+| **DjongPY** | [![PyPI](https://img.shields.io/pypi/v/djongpy?style=flat-square&color=3775A9)](https://pypi.org/project/djongpy/) | `pip install djongpy` |
+| **DjongPHP** | [![Packagist](https://img.shields.io/packagist/v/sahabatservice/djongphp?style=flat-square&color=F28D1A)](https://packagist.org/packages/sahabatservice/djongphp) | `composer require sahabatservice/djongphp` |
+| **DjongGO** | [![Go Reference](https://pkg.go.dev/badge/github.com/sahabatservice/DjongGO.svg)](https://pkg.go.dev/github.com/sahabatservice/DjongGO) | `go get github.com/sahabatservice/DjongGO@v0.1.0` |
+| **DjongLang** | [![PyPI](https://img.shields.io/pypi/v/djonglang?style=flat-square&color=3775A9)](https://pypi.org/project/djonglang/) | `pip install djonglang` |
+
+---
+
 ### Djong Ecosystem
 
 | Project | Runtime | External Deps | Live Docs | Playground | Source |
