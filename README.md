@@ -48,6 +48,10 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **DjongLang** | `.djong` (`JS`/`Py`/`C11`) | `0` | [EN](https://sahabatservice.github.io/DjongLang/) / [ID](https://sahabatservice.github.io/DjongLang/id/) | [Try](https://sahabatservice.github.io/DjongLang/playground.html) | [sahabatservice/DjongLang](https://github.com/sahabatservice/DjongLang) |
 | **djong-security-action** | GitHub Action | `0` | [Docs](https://github.com/sahabatservice/djong-security-action#readme) | — | [sahabatservice/djong-security-action](https://github.com/sahabatservice/djong-security-action) |
 | **Djong Toolkit** | VS Code `>= 1.80` | `0` | [Docs](https://github.com/sahabatservice/djong-toolkit-vscode#readme) | — | [sahabatservice/djong-toolkit-vscode](https://github.com/sahabatservice/djong-toolkit-vscode) |
+| **djong_flutter** | Dart / Flutter | `0` | [Docs](https://github.com/sahabatservice/djong_flutter#readme) | — | [sahabatservice/djong_flutter](https://github.com/sahabatservice/djong_flutter) |
+| **@djong/ui** | Web Components (ESM) | `0` | [Docs](https://github.com/sahabatservice/djong-ui#readme) | — | [sahabatservice/djong-ui](https://github.com/sahabatservice/djong-ui) |
+| **@djong/ai-sdk** | TypeScript / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-ai-sdk#readme) | — | [sahabatservice/djong-ai-sdk](https://github.com/sahabatservice/djong-ai-sdk) |
+| **@djong/cron** | TypeScript / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-cron#readme) | — | [sahabatservice/djong-cron](https://github.com/sahabatservice/djong-cron) |
 
 ---
 
