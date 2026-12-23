@@ -27,8 +27,11 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **create-djong** | [![npm](https://img.shields.io/npm/v/create-djong?style=flat-square&color=CB3837)](https://www.npmjs.com/package/create-djong) | `npx create-djong` |
 | **DjongPY** | [![PyPI](https://img.shields.io/pypi/v/djongpy?style=flat-square&color=3775A9)](https://pypi.org/project/djongpy/) | `pip install djongpy` |
 | **DjongPHP** | [![Packagist](https://img.shields.io/packagist/v/sahabatservice/djongphp?style=flat-square&color=F28D1A)](https://packagist.org/packages/sahabatservice/djongphp) | `composer require sahabatservice/djongphp` |
+| **DjongNET** | [![NuGet](https://img.shields.io/nuget/v/DjongNET?style=flat-square&color=004880)](https://www.nuget.org/packages/DjongNET) | `dotnet add package DjongNET` |
 | **DjongGO** | [![Go Reference](https://pkg.go.dev/badge/github.com/sahabatservice/DjongGO.svg)](https://pkg.go.dev/github.com/sahabatservice/DjongGO) | `go get github.com/sahabatservice/DjongGO@v0.1.0` |
+| **DjongRS** | [![crates.io](https://img.shields.io/crates/v/djongrs?style=flat-square&color=DEA584)](https://crates.io/crates/djongrs) | `cargo add djongrs` |
 | **DjongLang** | [![PyPI](https://img.shields.io/pypi/v/djonglang?style=flat-square&color=3775A9)](https://pypi.org/project/djonglang/) | `pip install djonglang` |
+| **Djong Toolkit** | [![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/sahabatservice.djong-toolkit?style=flat-square&color=007ACC)](https://marketplace.visualstudio.com/items?itemName=sahabatservice.djong-toolkit) | `code --install-extension sahabatservice.djong-toolkit` |
 
 ---
 
