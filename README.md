@@ -39,6 +39,9 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **@djong/mcp** | [![npm](https://img.shields.io/npm/v/%40djong%2Fmcp?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/mcp) | `npx -y @djong/mcp` |
 | **@djong/orm** | [![npm](https://img.shields.io/npm/v/%40djong%2Form?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/orm) | `npm install @djong/orm` |
 | **@djong/validator** | [![npm](https://img.shields.io/npm/v/%40djong%2Fvalidator?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/validator) | `npm install @djong/validator` |
+| **@djong/http** | [![npm](https://img.shields.io/npm/v/%40djong%2Fhttp?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/http) | `npm install @djong/http` |
+| **@djong/env** | [![npm](https://img.shields.io/npm/v/%40djong%2Fenv?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/env) | `npm install @djong/env` |
+| **@djong/logger** | [![npm](https://img.shields.io/npm/v/%40djong%2Flogger?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/logger) | `npm install @djong/logger` |
 | **djong-security-action** | [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-v0.1.1-24292F?style=flat-square&logo=github)](https://github.com/marketplace/actions/djong-security-zero-dep-audit) | `uses: sahabatservice/djong-security-action@v0.1.1` |
 | **djong-saas-kit** | [![GitHub Template](https://img.shields.io/badge/GitHub-Template%20Repo-24292F?style=flat-square&logo=github)](https://github.com/sahabatservice/djong-saas-kit) | `git clone https://github.com/sahabatservice/djong-saas-kit.git` |
 
@@ -65,6 +68,9 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **djong-saas-kit** | GitHub Template (Node.js / SQLite) | `0` | [Docs](https://github.com/sahabatservice/djong-saas-kit#readme) | — | [sahabatservice/djong-saas-kit](https://github.com/sahabatservice/djong-saas-kit) |
 | **@djong/orm** | Node.js `>= 22` (`node:sqlite`) | `0` | [Docs](https://github.com/sahabatservice/djong-orm#readme) | — | [sahabatservice/djong-orm](https://github.com/sahabatservice/djong-orm) |
 | **@djong/validator** | Node.js `>= 22` / ESM / Browsers | `0` | [Docs](https://github.com/sahabatservice/djong-validator#readme) | — | [sahabatservice/djong-validator](https://github.com/sahabatservice/djong-validator) |
+| **@djong/http** | Node.js `>= 22` (`fetch`) | `0` | [Docs](https://github.com/sahabatservice/djong-http#readme) | — | [sahabatservice/djong-http](https://github.com/sahabatservice/djong-http) |
+| **@djong/env** | Node.js `>= 22` | `0` | [Docs](https://github.com/sahabatservice/djong-env#readme) | — | [sahabatservice/djong-env](https://github.com/sahabatservice/djong-env) |
+| **@djong/logger** | Node.js `>= 22` | `0` | [Docs](https://github.com/sahabatservice/djong-logger#readme) | — | [sahabatservice/djong-logger](https://github.com/sahabatservice/djong-logger) |
 
 ---
 
