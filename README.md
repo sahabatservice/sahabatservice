@@ -43,6 +43,8 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **@djong/env** | [![npm](https://img.shields.io/npm/v/%40djong%2Fenv?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/env) | `npm install @djong/env` |
 | **@djong/logger** | [![npm](https://img.shields.io/npm/v/%40djong%2Flogger?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/logger) | `npm install @djong/logger` |
 | **@djong/cache** | [![npm](https://img.shields.io/npm/v/%40djong%2Fcache?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/cache) | `npm install @djong/cache` |
+| **@djong/auth** | [![npm](https://img.shields.io/npm/v/%40djong%2Fauth?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/auth) | `npm install @djong/auth` |
+| **@djong/rate-limit** | [![npm](https://img.shields.io/npm/v/%40djong%2Frate-limit?style=flat-square&color=CB3837)](https://www.npmjs.com/package/@djong/rate-limit) | `npm install @djong/rate-limit` |
 | **djong-security-action** | [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-v0.1.1-24292F?style=flat-square&logo=github)](https://github.com/marketplace/actions/djong-security-zero-dep-audit) | `uses: sahabatservice/djong-security-action@v0.1.1` |
 | **djong-saas-kit** | [![GitHub Template](https://img.shields.io/badge/GitHub-Template%20Repo-24292F?style=flat-square&logo=github)](https://github.com/sahabatservice/djong-saas-kit) | `git clone https://github.com/sahabatservice/djong-saas-kit.git` |
 | **djong-mobile-kit** | [![GitHub Template](https://img.shields.io/badge/GitHub-Template%20Repo-24292F?style=flat-square&logo=github)](https://github.com/sahabatservice/djong-mobile-kit) | `git clone https://github.com/sahabatservice/djong-mobile-kit.git` |
@@ -74,6 +76,8 @@ Every project is built strictly on its host standard library (`0 npm`, `0 pip`, 
 | **@djong/env** | Node.js `>= 22` | `0` | [Docs](https://github.com/sahabatservice/djong-env#readme) | — | [sahabatservice/djong-env](https://github.com/sahabatservice/djong-env) |
 | **@djong/logger** | Node.js `>= 22` | `0` | [Docs](https://github.com/sahabatservice/djong-logger#readme) | — | [sahabatservice/djong-logger](https://github.com/sahabatservice/djong-logger) |
 | **@djong/cache** | Node.js `>= 22` / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-cache#readme) | — | [sahabatservice/djong-cache](https://github.com/sahabatservice/djong-cache) |
+| **@djong/auth** | Node.js `>= 22` / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-auth#readme) | — | [sahabatservice/djong-auth](https://github.com/sahabatservice/djong-auth) |
+| **@djong/rate-limit** | Node.js `>= 22` / ESM | `0` | [Docs](https://github.com/sahabatservice/djong-rate-limit#readme) | — | [sahabatservice/djong-rate-limit](https://github.com/sahabatservice/djong-rate-limit) |
 | **djong-mobile-kit** | GitHub Template (Flutter / Dart) | `0` | [Docs](https://github.com/sahabatservice/djong-mobile-kit#readme) | — | [sahabatservice/djong-mobile-kit](https://github.com/sahabatservice/djong-mobile-kit) |
 
 ---
